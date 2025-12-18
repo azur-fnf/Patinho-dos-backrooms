@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Patohh.png">
+	<!-- Created by azurion -->
+	<SubTexture name="Idle0000" x="502" y="0" width="498" height="491" frameX="1" frameY="-2" frameWidth="500" frameHeight="500"/>
+	<SubTexture name="Walking0000" x="502" y="0" width="498" height="491" frameX="1" frameY="-2" frameWidth="500" frameHeight="500"/>
+	<SubTexture name="Walking0001" x="0" y="0" width="502" height="498" frameX="2" frameY="-1" frameWidth="500" frameHeight="500"/>
+	<SubTexture name="Walking0002" x="0" y="498" width="500" height="489" frameX="-2" frameY="-2" frameWidth="500" frameHeight="500"/>
+</TextureAtlas>

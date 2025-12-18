@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="texture.png">
+	<!-- Azurion -->
+	<SubTexture name="chao0000" x="338" y="0" width="204" height="204" frameX="2" frameY="2" frameWidth="200" frameHeight="200"/>
+	<SubTexture name="Parede0000" x="0" y="0" width="338" height="504" frameX="2" frameY="2" frameWidth="334" frameHeight="500"/>
+</TextureAtlas>

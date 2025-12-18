@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64"
+     xmlns="http://www.w3.org/2000/svg">
+
+    <title>Cursor Preto com Borda Cinza</title>
+
+    <path 
+        d="M4,4 
+           L4,44 
+           L16,32 
+           L28,52 
+           L36,46 
+           L24,26 
+           L44,26 
+           Z"
+        fill="#000000"
+        stroke="#808080"
+        stroke-width="3"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+    />
+</svg>
+
